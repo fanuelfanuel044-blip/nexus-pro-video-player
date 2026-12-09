@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS — PRO VIDEO PLAYER</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">N</div>
+        <div>
+          <h1>NEXUS</h1>
+          <small>PRO VIDEO PLAYER</small>
+        </div>
+      </div>
+      <input type="text" id="search" placeholder="⌕ Rechercher une vidéo...">
+      <button class="premium">✦ PREMIUM</button>
+    </header>
+
+    <div class="layout">
+      <aside class="sidebar">
+        <button>⌂ Accueil</button>
+        <button>▶ Ma bibliothèque</button>
+        <button>◷ Historique</button>
+        <button id="favoritesBtn">☆ Favoris</button>
+        <button>♛ Premium</button>
+        <button>⚙ Paramètres</button>
+      </aside>
+
+      <main class="content">
+        <div class="screen">
+          <video id="video" controls></video>
+        </div>
+
+        <div class="controls">
+          <button id="previous">⏮ PRÉCÉDENT</button>
+          <button id="next">SUIVANT ⏭</button>
+        </div>
+
+        <div class="progress-area">
+          <span id="currentTime">0:00</span>
+          <input type="range" id="progress" value="0" min="0" max="100">
+          <span id="duration">0:00</span>
+        </div>
+
+        <div class="volume-area">
+          <span>🔊</span>
+          <input type="range" id="volume" min="0" max="100" value="100">
+          <span id="volumeValue">100%</span>
+        </div>
+
+        <div class="upload">
+          <label for="file">＋ AJOUTER DES VIDÉOS</label>
+          <input type="file" id="file" accept="video/*" multiple>
+        </div>
+
+        <h2>MA BIBLIOTHÈQUE</h2>
+        <div id="library" class="library"></div>
+        <button id="cinema">🎬 MODE CINÉMA</button>
+      </main>
+
+      <aside class="right-panel">
+        <h2>À SUIVRE</h2>
+        <p>Tes prochaines vidéos apparaîtront ici.</p>
+      </aside>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
